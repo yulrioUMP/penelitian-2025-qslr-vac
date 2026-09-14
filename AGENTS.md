@@ -2,7 +2,8 @@
 
 ## Konteks Proyek
 - Repositori: `VAC_CSLR_QSLR_2_1`.
-- Fokus Saat Ini: Memahami arsitektur Vanilla Continuous Sign Language Recognition (CSLR).
+- Fokus: Pengembangan arsitektur berbasis baseline (bukan VAC).
+- **Aturan VAC**: VAC (ConvCTC + Dist Loss) adalah karya orang lain dan TIDAK DIGUNAKAN. Semua pengembangan murni turunan dari baseline (`main`, `exp-keypoint`, `exp-temporal-attention`).
 - Direktori Catatan: Seluruh penjelasan arsitektur disimpan di `/home/rajo/Documents/My Researchs/VAC_CSLR_QSLR_2_1/learning/`.
 
 ## Aturan Komunikasi & Dokumentasi
@@ -17,3 +18,12 @@
 4. **Alur Belajar yang Sedang Berjalan**:
    - Selesai: Conv2D (ResNet/Masked_BN), Conv1D (Temporal Local).
    - Selanjutnya: BiLSTM (Temporal Global), CTC Loss.
+
+## Struktur Branch & Status Eksperimen
+- **`main`**: Baseline (2DCNN -> 1DCNN -> BiLSTM -> CTC).
+- **`exp-keypoint`**: Baseline + Cross-Modal Attention (CMA) + Keypoint.
+  - Hasil Training: Dev WER 5.88%, Test WER 29.66% (Overfitting parah).
+- **`exp-temporal-attention`**: Baseline + Temporal Self-Attention (setelah BiLSTM).
+  - Status: Modul siap, belum di-run.
+
+Tujuan penelitian dan rangkuman log training tersimpan di `/home/rajo/Documents/My Researchs/VAC_CSLR_QSLR_2_1/code.txt`.
