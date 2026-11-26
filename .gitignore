@@ -6,9 +6,11 @@ README_OLD.md
 walkthrough.md
 vac.md
 /learning
+/presentasi
 
 
 __pycache__/
 *.pyc
 
 /dataset/QSLR2024
+.opencode
